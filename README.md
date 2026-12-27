@@ -119,17 +119,42 @@ Combina colores delicados, GIF animados, transiciones suaves, controles personal
 
 <a id="preview"></a>
 
+
 ## 📸 Preview / Vista previa
 
 <div align="center">
 
-### ♡ Home Page / Página principal ♡
+### ୨ৎ Home Page / Página principal ୨ৎ
 
-*Screenshot coming soon / Captura próximamente*
-
-<!--
 <img src="screenshots/home.png" width="900" alt="Pink YouTube Music Home">
--->
+
+<br>
+
+### ୨ৎ Music Player / Reproductor musical ୨ৎ
+
+<img src="screenshots/player.png" width="900" alt="Pink Music Player">
+
+<br>
+
+### ୨ৎ Pink Lyrics 1.2 ୨ৎ
+
+<img src="screenshots/lyrics.png" width="900" alt="Pink Lyrics">
+
+<br>
+
+### ୨ৎ Settings / Configuración ୨ৎ
+
+<img src="screenshots/settings.png" width="900" alt="Pink Lyrics Settings">
+
+<br>
+
+୨୧ ───────────── ♡ ───────────── ୨୧
+
+*Because music sounds prettier in pink.*
+
+</div>
+
+---
 
 ### ♡ Music Player / Reproductor musical ♡
 
