@@ -1,0 +1,962 @@
+/* ==UserStyle==
+@name         Pink YouTube Music
+@namespace    github.com/alhelimoli22/pink-youtube-music.user.css
+@version      1.0.0
+@description  A cute pastel pink theme for YouTube Music.
+@author       alhelimoli22
+==/UserStyle== */
+
+@-moz-document domain("music.youtube.com") {
+
+/* YouTube Music: blanco y rosa.
+   Aplicar al dominio music.youtube.com */
+
+/* ===== Colores principales ===== */
+html, html[dark], [dark] {
+  --fondo: #FFFFFF;
+  --rosa: #FF9EB0;
+  --rosa-claro: #FFE6EA;
+  --texto: #2B1B20;
+  --texto-suave: #6E5059;
+
+  --ytmusic-general-background-a: var(--fondo) !important;
+  --ytmusic-general-background-c: var(--fondo) !important;
+  --ytmusic-background: var(--fondo) !important;
+  --yt-spec-base-background: var(--fondo) !important;
+  --yt-spec-raised-background: var(--rosa-claro) !important;
+  --yt-spec-menu-background: var(--rosa-claro) !important;
+
+  --ytmusic-text-primary: var(--texto) !important;
+  --ytmusic-text-secondary: var(--texto-suave) !important;
+  --yt-spec-text-primary: var(--texto) !important;
+  --yt-spec-text-secondary: var(--texto-suave) !important;
+  --ytmusic-color-white1: var(--texto) !important;
+  --ytmusic-color-white1-alpha70: var(--texto-suave) !important;
+  --ytmusic-color-white1-alpha50: var(--texto-suave) !important;
+  --yt-spec-icon-active-other: var(--texto) !important;
+  --yt-spec-call-to-action: #B8335A !important;
+}
+
+/* ===== Fondo blanco ===== */
+html, body,
+ytmusic-app,
+ytmusic-app-layout,
+ytmusic-browse-response,
+ytmusic-player-page,
+#nav-bar-background,
+#guide-wrapper,
+#guide-content,
+#mini-guide,
+#mini-guide-background {
+  background: var(--fondo) !important;
+  color: var(--texto) !important;
+}
+
+/* ===== Quitar imagen y degradado oscuro ===== */
+ytmusic-browse-response #background,
+ytmusic-app-layout #background,
+.background-gradient {
+  background: var(--fondo) !important;
+  background-image: none !important;
+}
+
+ytmusic-fullbleed-thumbnail-renderer {
+  opacity: 1 !important;
+}
+
+/* ===== Textos e iconos ===== */
+yt-formatted-string,
+ytmusic-guide-entry-renderer .title,
+ytmusic-nav-bar yt-icon,
+ytmusic-player-bar yt-icon,
+ytmusic-guide-renderer yt-icon {
+  color: var(--texto) !important;
+}
+
+.subtitle,
+.subtitle yt-formatted-string,
+.byline,
+.secondary-flex-columns yt-formatted-string {
+  color: var(--texto-suave) !important;
+}
+
+/* ===== Barra de búsqueda ===== */
+ytmusic-search-box .search-box,
+ytmusic-search-box #suggestion-list,
+ytmusic-search-box[opened] .search-box {
+  background: var(--rosa-claro) !important;
+  border-color: var(--rosa) !important;
+}
+
+ytmusic-search-box input,
+ytmusic-search-box input::placeholder,
+ytmusic-search-box yt-icon {
+  color: var(--texto) !important;
+}
+
+/* ===== Barra de reproducción inferior ===== */
+ytmusic-player-bar,
+#player-bar-background {
+  background: var(--rosa-claro) !important;
+}
+
+#progress-bar,
+#volume-slider,
+#expand-volume-slider {
+  --paper-slider-active-color: var(--rosa) !important;
+  --paper-slider-knob-color: var(--rosa) !important;
+  --paper-slider-knob-start-color: var(--rosa) !important;
+  --paper-slider-secondary-color: #FFC4CF !important;
+  --paper-slider-container-color: #F4C9D1 !important;
+}
+
+/* ===== Menú de cuenta y menús emergentes ===== */
+.ytmusicMultiPageMenuRendererHostAccountMenu,
+ytmusic-multi-page-menu-renderer,
+ytmusic-multi-page-menu-renderer #header,
+ytmusic-multi-page-menu-renderer #container,
+ytd-active-account-header-renderer,
+ytmusic-menu-popup-renderer,
+tp-yt-paper-listbox,
+tp-yt-paper-dialog {
+  background: var(--rosa-claro) !important;
+  color: var(--texto) !important;
+}
+
+.ytmusicMultiPageMenuRendererHostAccountMenu * {
+  color: var(--texto) !important;
+}
+
+/* ===== Detalles en rosa ===== */
+ytmusic-chip-cloud-chip-renderer a,
+ytmusic-chip-cloud-chip-renderer button {
+  background: var(--rosa-claro) !important;
+  border-color: var(--rosa) !important;
+}
+
+ytmusic-chip-cloud-chip-renderer[chip-style="STYLE_PRIMARY"] a,
+ytmusic-guide-entry-renderer[active] tp-yt-paper-item,
+ytmusic-guide-entry-renderer tp-yt-paper-item:hover,
+ytmusic-menu-popup-renderer tp-yt-paper-item:hover {
+  background: var(--rosa) !important;
+}
+
+ytmusic-guide-entry-renderer tp-yt-paper-item {
+  border-radius: 8px;
+}
+
+tp-yt-paper-tabs {
+  --paper-tabs-selection-bar-color: var(--rosa) !important;
+}
+
+/* ===== Barras de desplazamiento ===== */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--fondo);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--rosa);
+  border-radius: 8px;
+}
+
+/* ===== Iconos blancos sobre las portadas ===== */
+ytmusic-item-thumbnail-overlay-renderer yt-icon,
+ytmusic-play-button-renderer yt-icon {
+  color: #FFFFFF !important;
+}
+
+/* ===== Barra superior y menú lateral ===== */
+html body #nav-bar-background,
+html body #guide-wrapper,
+html body #guide-content,
+html body #mini-guide-background,
+html body #mini-guide,
+html body ytmusic-guide-renderer {
+  background: #FFB8C5 !important;
+}
+
+html body #nav-bar-background {
+  opacity: 1 !important;
+}
+
+/* ===== Menú de cuenta ===== */
+html body .ytmusicMultiPageMenuRendererHostAccountMenu,
+html body ytmusic-multi-page-menu-renderer {
+  background: #FFE6EA !important;
+  --yt-spec-menu-background: #FFE6EA !important;
+  --yt-spec-base-background: #FFE6EA !important;
+  --yt-spec-raised-background: #FFE6EA !important;
+}
+
+html body .ytmusicMultiPageMenuRendererHostAccountMenu *:not(img):not(:hover),
+html body ytmusic-multi-page-menu-renderer *:not(img):not(:hover) {
+  background-color: transparent !important;
+}
+
+.ytmusicMultiPageMenuRendererHostAccountMenu * {
+  background-color: transparent !important;
+  color: #2B1B20 !important;
+}
+
+.ytmusicMultiPageMenuRendererHostAccountMenu,
+.ytmusicMultiPageMenuRendererHostAccountMenu #header,
+.ytmusicMultiPageMenuRendererHostAccountMenu #container,
+.ytmusicMultiPageMenuRendererHostAccountMenu #sections {
+  background: #FFE6EA !important;
+}
+
+/* ===== Minirreproductor ===== */
+ytmusic-miniplayer[slot="player-bar"],
+ytmusic-miniplayer [slot="player-bar"],
+.ytMusicMiniPlayerLeftSection,
+.ytMusicMiniPlayerMiddleSection,
+.ytMusicMiniPlayerRightSection {
+  background: #FFB8C5 !important;
+  color: #2B1B20 !important;
+}
+
+/* ===== Scroller del menú lateral ===== */
+.scroller.scroller-on-hover.ytmusic-guide-section-renderer {
+  scrollbar-color: #FF5C7A transparent !important;
+}
+
+.scroller.ytmusic-guide-section-renderer::-webkit-scrollbar-thumb {
+  background: #FF5C7A !important;
+}
+
+/* ===== Línea de progreso del minirreproductor ===== */
+ytmusic-miniplayer #progress-bar {
+  --paper-slider-active-color: #FF5C7A !important;
+  --paper-slider-knob-color: #FF5C7A !important;
+  --paper-slider-knob-start-color: #FF5C7A !important;
+}
+
+ytmusic-miniplayer #progress-bar #primaryProgress,
+ytmusic-miniplayer #progress-bar .slider-knob-inner,
+ytmusic-miniplayer .ytProgressBarLineProgressBarPlayed,
+ytmusic-miniplayer .ytProgressBarPlayheadProgressBarPlayheadDot {
+  background: #FF5C7A !important;
+  border-color: #FF5C7A !important;
+}
+
+/* ===== Botón de play: círculo blanco, triángulo rosa ===== */
+ytmusic-play-button-renderer .content-wrapper,
+ytmusic-miniplayer #play-pause-button {
+  background: #FFFFFF !important;
+  border-radius: 50% !important;
+}
+
+ytmusic-play-button-renderer .content-wrapper yt-icon,
+ytmusic-play-button-renderer .content-wrapper .ytSpecIconShapeHost,
+ytmusic-miniplayer #play-pause-button yt-icon,
+ytmusic-miniplayer #play-pause-button .ytSpecIconShapeHost {
+  color: #FF5C7A !important;
+  fill: #FF5C7A !important;
+}
+
+/* ===== Scroller de los carruseles ===== */
+ytmusic-carousel,
+ytmusic-carousel .style-scope.ytmusic-carousel {
+  scrollbar-color: #FF5C7A transparent !important;
+}
+
+ytmusic-carousel ::-webkit-scrollbar-thumb,
+ytmusic-carousel .style-scope.ytmusic-carousel::-webkit-scrollbar-thumb {
+  background: #FF5C7A !important;
+}
+
+/* ===== Botones de los carruseles ===== */
+#previous-items-button button,
+#more-content-button button,
+#more-content-button a {
+  background: #FF9EB0 !important;
+  border-color: #FF9EB0 !important;
+}
+
+#next-items-button button {
+  background: #FF5C7A !important;
+  border-color: #FF5C7A !important;
+}
+
+#previous-items-button yt-icon,
+#next-items-button yt-icon,
+#more-content-button yt-formatted-string,
+#more-content-button button,
+#more-content-button a,
+#more-content-button .ytSpecButtonShapeNextButtonTextContent {
+  color: #2B1B20 !important;
+}
+
+/* ===== Textos en blanco puro ===== */
+.ytmusicTrackInfoTitle,
+.ytmusicTrackInfoTitle *,
+.ytmusicTrackInfoByline,
+.ytmusicTrackInfoByline *,
+.ytMusicMiniPlayerTimeInfo,
+.ytMusicMiniPlayerTimeInfo *,
+ytmusic-guide-renderer yt-formatted-string,
+ytmusic-guide-renderer yt-formatted-string.title,
+ytmusic-guide-renderer yt-formatted-string.subtitle,
+ytmusic-guide-renderer .title,
+ytmusic-guide-renderer .subtitle {
+  color: #FFFFFF !important;
+}
+
+/* ===== Botones de la cuadrícula ===== */
+ytmusic-navigation-button-renderer {
+  background: transparent !important;
+}
+
+ytmusic-navigation-button-renderer button {
+  background-color: #FFFFFF !important;
+  border-radius: 8px !important;
+  overflow: hidden !important;
+}
+
+ytmusic-navigation-button-renderer button:hover {
+  background-color: #FFE6EA !important;
+}
+
+/* ===== Tarjeta destacada: degradado blanco a rosa ===== */
+.card-container.ytmusic-card-shelf-renderer,
+.main-card-container.ytmusic-card-shelf-renderer {
+  background: transparent !important;
+}
+
+ytmusic-card-shelf-renderer .card-content-container {
+  background: linear-gradient(
+    to bottom,
+    #FFFFFF 0%,
+    #FF5C7A 100%
+  ) !important;
+  border-radius: 8px !important;
+}
+
+ytmusic-card-shelf-renderer .card-content-container > *,
+ytmusic-card-shelf-renderer .details-container {
+  background-color: transparent !important;
+}
+
+ytmusic-card-shelf-renderer .card-content-container yt-formatted-string,
+ytmusic-card-shelf-renderer .card-content-container yt-formatted-string.title,
+ytmusic-card-shelf-renderer .card-content-container yt-formatted-string.subtitle,
+ytmusic-card-shelf-renderer .card-content-container yt-formatted-string a {
+  color: #000000 !important;
+}
+
+/* ===== Menú de selección múltiple ===== */
+ytmusic-multi-select-menu-renderer,
+ytmusic-multi-select-menu-renderer .style-scope.ytmusic-multi-select-menu-renderer {
+  background-color: #FFE6EA !important;
+  color: #2B1B20 !important;
+}
+
+/* ===== Cabecera grande: degradado rosa a blanco ===== */
+ytmusic-immersive-header-renderer .content-container-wrapper {
+  background: linear-gradient(
+    to bottom,
+    #FF5C7A 0%,
+    rgba(255, 92, 122, 0) 100%
+  ) !important;
+}
+
+ytmusic-immersive-header-renderer .content-container-wrapper::before,
+ytmusic-immersive-header-renderer .content-container-wrapper::after {
+  background: transparent !important;
+}
+
+ytmusic-immersive-header-renderer .content-container-wrapper yt-formatted-string,
+ytmusic-immersive-header-renderer .content-container-wrapper yt-formatted-string.title,
+ytmusic-immersive-header-renderer .content-container-wrapper yt-formatted-string.subtitle,
+ytmusic-immersive-header-renderer .content-container-wrapper yt-formatted-string a {
+  color: #000000 !important;
+}
+
+/* ===== Botón de suscripción: transición de color ===== */
+ytmusic-subscribe-button-renderer button,
+ytmusic-subscribe-button-renderer #subscribe-button,
+ytmusic-subscribe-button-renderer tp-yt-paper-button,
+yt-subscribe-button-view-model button {
+  transition: background-color 0.2s ease,
+              border-color 0.2s ease !important;
+}
+
+/* ===== Botón de suscripción al presionarlo ===== */
+html body ytmusic-subscribe-button-renderer button:active,
+html body ytmusic-subscribe-button-renderer #subscribe-button:active,
+html body ytmusic-subscribe-button-renderer tp-yt-paper-button:active,
+html body yt-subscribe-button-view-model button:active {
+  background: #FF5C7A !important;
+  background-color: #FF5C7A !important;
+  border-color: #FF5C7A !important;
+  color: #000000 !important;
+}
+
+/* ===== Botón suscrito: rosa permanente ===== */
+html body ytmusic-subscribe-button-renderer[subscribed] button,
+html body ytmusic-subscribe-button-renderer[subscribed] #subscribe-button,
+html body ytmusic-subscribe-button-renderer[subscribed] tp-yt-paper-button,
+html body ytmusic-subscribe-button-renderer[subscribed] .yt-spec-button-shape-next,
+html body ytmusic-subscribe-button-renderer button[aria-pressed="true"],
+html body yt-subscribe-button-view-model button[aria-pressed="true"],
+html body yt-subscribe-button-view-model button[aria-label="Suscrito"],
+html body yt-subscribe-button-view-model button[aria-label="Subscribed"] {
+  background: #FF5C7A !important;
+  background-color: #FF5C7A !important;
+  background-image: none !important;
+  border-color: #FF5C7A !important;
+  color: #000000 !important;
+}
+
+/* ===== Efecto rosa al pulsar el botón de suscripción ===== */
+ytmusic-subscribe-button-renderer button:active .ytSpecTouchFeedbackShapeFill,
+ytmusic-subscribe-button-renderer[subscribed] button .ytSpecTouchFeedbackShapeFill,
+yt-subscribe-button-view-model button:active .ytSpecTouchFeedbackShapeFill {
+  background-color: #FF5C7A !important;
+  border-color: #FF5C7A !important;
+}
+
+/* ===== Texto e iconos del botón suscrito ===== */
+ytmusic-subscribe-button-renderer[subscribed] button *,
+ytmusic-subscribe-button-renderer[subscribed] yt-formatted-string,
+ytmusic-subscribe-button-renderer[subscribed] yt-icon,
+ytmusic-subscribe-button-renderer button:active *,
+yt-subscribe-button-view-model button[aria-pressed="true"] *,
+yt-subscribe-button-view-model button[aria-label="Suscrito"] *,
+yt-subscribe-button-view-model button[aria-label="Subscribed"] * {
+  color: #000000 !important;
+  fill: #000000 !important;
+}
+
+/* ===== Comentarios: letras e iconos en negro ===== */
+.ytmusicCommentsComponentItem,
+.ytmusicCommentsComponentItem *,
+.ytmusicCommentsComponentItem yt-formatted-string,
+.ytmusicCommentsComponentItem yt-icon {
+  color: #000000 !important;
+}
+
+/* ===== Al pasar el puntero sobre canción o álbum ===== */
+ytmusic-app-layout ytmusic-item-thumbnail-overlay-renderer #background {
+  background: rgba(255, 158, 176, 0.45) !important;
+}
+
+ytmusic-app-layout ytmusic-responsive-list-item-renderer:hover {
+  background-color: rgba(255, 158, 176, 0.45) !important;
+}
+
+/* ===== GIF sobre la portada de la canción actual ===== */
+html {
+  --mi-gif: url("https://media.giphy.com/media/c9J6sCu9HrChJUmzWs/giphy.gif");
+}
+
+/* ===== Posición del GIF ===== */
+ytmusic-player #song-image,
+ytmusic-player-bar .thumbnail-image-wrapper,
+.ytMusicMiniPlayerLeftSection :has(> img) {
+  position: relative !important;
+}
+
+/* ===== Superposición del GIF ===== */
+ytmusic-player #song-image::after,
+ytmusic-player-bar .thumbnail-image-wrapper::after,
+.ytMusicMiniPlayerLeftSection :has(> img)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--mi-gif) center / contain no-repeat;
+  opacity: 1;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* ===== Cuadro de confirmación rosa claro ===== */
+html body yt-confirm-dialog-renderer.ytmusic-popup-container {
+  background: #FFE6EA !important;
+  background-color: #FFE6EA !important;
+  color: #000000 !important;
+
+  --yt-spec-base-background: #FFE6EA !important;
+  --yt-spec-raised-background: #FFE6EA !important;
+  --yt-spec-menu-background: #FFE6EA !important;
+  --yt-spec-text-primary: #000000 !important;
+  --yt-spec-text-secondary: #000000 !important;
+  --yt-spec-call-to-action: #000000 !important;
+  --ytmusic-text-primary: #000000 !important;
+  --ytmusic-text-secondary: #000000 !important;
+  --paper-dialog-background-color: #FFE6EA !important;
+  --paper-dialog-color: #000000 !important;
+}
+
+/* ===== Fondo interno del cuadro de confirmación ===== */
+html body yt-confirm-dialog-renderer.ytmusic-popup-container #dialog,
+html body yt-confirm-dialog-renderer.ytmusic-popup-container #container,
+html body yt-confirm-dialog-renderer.ytmusic-popup-container #content,
+html body yt-confirm-dialog-renderer.ytmusic-popup-container #header,
+html body yt-confirm-dialog-renderer.ytmusic-popup-container #buttons,
+html body yt-confirm-dialog-renderer.ytmusic-popup-container tp-yt-paper-dialog {
+  background: #FFE6EA !important;
+  color: #000000 !important;
+}
+
+/* ===== Letras negras del cuadro de confirmación ===== */
+html body yt-confirm-dialog-renderer.ytmusic-popup-container *,
+html body yt-confirm-dialog-renderer.ytmusic-popup-container yt-formatted-string,
+html body yt-confirm-dialog-renderer.ytmusic-popup-container button,
+html body yt-confirm-dialog-renderer.ytmusic-popup-container a,
+html body yt-confirm-dialog-renderer.ytmusic-popup-container yt-icon {
+  color: #000000 !important;
+}
+
+/* ===== Iconos negros del cuadro de confirmación ===== */
+html body yt-confirm-dialog-renderer.ytmusic-popup-container yt-icon svg,
+html body yt-confirm-dialog-renderer.ytmusic-popup-container .ytSpecIconShapeHost {
+  fill: #000000 !important;
+  color: #000000 !important;
+}
+
+/* ===== Touch Feedback completamente rosa ===== */
+html body .ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse {
+  background: #FFB8C5 !important;
+  background-color: #FFB8C5 !important;
+  background-image: none !important;
+  border-color: #FFB8C5 !important;
+  color: #000000 !important;
+  border-radius: inherit !important;
+  opacity: 1 !important;
+
+  --yt-spec-text-primary: #000000 !important;
+  --yt-spec-text-secondary: #000000 !important;
+  --yt-spec-icon-active-other: #000000 !important;
+}
+
+/* ===== Capas internas del Touch Feedback ===== */
+html body .ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse .ytSpecTouchFeedbackShapeFill,
+html body .ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse .ytSpecTouchFeedbackShapeStroke,
+html body .ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse::before,
+html body .ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse::after {
+  background: #FFB8C5 !important;
+  background-color: #FFB8C5 !important;
+  background-image: none !important;
+  border-color: #FFB8C5 !important;
+  border-radius: inherit !important;
+}
+
+/* ===== Mantener el rosa al pasar el puntero o presionar ===== */
+html body .ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse:hover,
+html body .ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse:active,
+html body .ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse:focus {
+  background: #FFB8C5 !important;
+  border-color: #FFB8C5 !important;
+  color: #000000 !important;
+}
+
+/* ===== Botones que contienen el Touch Feedback ===== */
+html body button:has(.ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse),
+html body a:has(.ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse),
+html body [role="button"]:has(.ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse) {
+  background-color: #FFB8C5 !important;
+  border-color: #FFB8C5 !important;
+  color: #000000 !important;
+}
+
+/* ===== Letras negras del Touch Feedback ===== */
+html body .ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse *,
+html body button:has(.ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse) *,
+html body a:has(.ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse) *,
+html body [role="button"]:has(.ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse) * {
+  color: #000000 !important;
+}
+
+/* ===== Iconos negros del Touch Feedback ===== */
+html body .ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse yt-icon,
+html body .ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse svg,
+html body button:has(.ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse) yt-icon,
+html body button:has(.ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse) svg,
+html body button:has(.ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse) .ytSpecIconShapeHost,
+html body a:has(.ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse) svg,
+html body [role="button"]:has(.ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse) svg {
+  color: #000000 !important;
+  fill: #000000 !important;
+}
+
+/* ===== Evitar que el fondo rosa tape letras e iconos ===== */
+html body .ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse {
+  pointer-events: none !important;
+  z-index: 0 !important;
+}
+
+html body button:has(.ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse) .ytSpecButtonShapeNextButtonTextContent,
+html body button:has(.ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse) .ytSpecButtonShapeNextIconButtonIcon,
+html body button:has(.ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse) .ytSpecIconShapeHost,
+html body button:has(.ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse) yt-formatted-string,
+html body button:has(.ytSpecTouchFeedbackShapeHost.ytSpecTouchFeedbackShapeTouchResponse) yt-icon {
+  position: relative !important;
+  z-index: 1 !important;
+  color: #000000 !important;
+}
+
+/* ===== Conservar el rosa fuerte del botón Suscrito ===== */
+html body ytmusic-subscribe-button-renderer[subscribed] button,
+html body ytmusic-subscribe-button-renderer[subscribed] button .ytSpecTouchFeedbackShapeHost,
+html body ytmusic-subscribe-button-renderer[subscribed] button .ytSpecTouchFeedbackShapeFill,
+html body ytmusic-subscribe-button-renderer[subscribed] button .ytSpecTouchFeedbackShapeStroke,
+html body ytmusic-subscribe-button-renderer button:active,
+html body ytmusic-subscribe-button-renderer button:active .ytSpecTouchFeedbackShapeHost,
+html body ytmusic-subscribe-button-renderer button:active .ytSpecTouchFeedbackShapeFill,
+html body yt-subscribe-button-view-model button:is([aria-pressed="true"], [aria-label="Suscrito"], [aria-label="Subscribed"], :active),
+html body yt-subscribe-button-view-model button:is([aria-pressed="true"], [aria-label="Suscrito"], [aria-label="Subscribed"], :active) .ytSpecTouchFeedbackShapeHost,
+html body yt-subscribe-button-view-model button:is([aria-pressed="true"], [aria-label="Suscrito"], [aria-label="Subscribed"], :active) .ytSpecTouchFeedbackShapeFill {
+  background: #FF5C7A !important;
+  background-color: #FF5C7A !important;
+  border-color: #FF5C7A !important;
+  color: #000000 !important;
+}
+
+
+/* =====================================================
+   SECCIÓN LETRA: NUEVO DISEÑO ROSA PASTEL CORREGIDO
+   ===================================================== */
+
+/* ===== Configuración personalizable ===== */
+html {
+  --letra-rosa: #FFB8C5;
+  --letra-rosa-claro: #FFE6EA;
+  --letra-blanco: #FFFFFF;
+  --letra-color: #000000;
+  --letra-tamano: 30px;
+  --letra-grosor: 700;
+  --letra-interlineado: 1.8;
+
+  --letra-fondo: linear-gradient(
+    145deg,
+    #FFB8C5 0%,
+    #FFE6EA 45%,
+    #FFFFFF 100%
+  );
+}
+
+/* ===== Activación exclusiva de la pestaña LETRA ===== */
+/* nth-of-type cuenta solamente las pestañas,
+   sin contar el div de la barra de selección. */
+
+html body ytmusic-player-page:has(
+  tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"]
+) {
+  background: var(--letra-fondo) !important;
+  background-image: var(--letra-fondo) !important;
+
+  --ytmusic-general-background-a: transparent !important;
+  --ytmusic-general-background-c: transparent !important;
+  --ytmusic-background: transparent !important;
+  --yt-spec-base-background: transparent !important;
+
+  color: #000000 !important;
+}
+
+/* ===== Fondo transparente de los paneles internos ===== */
+html body ytmusic-player-page:has(
+  tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"]
+) :is(
+  #background,
+  #main-panel,
+  #side-panel,
+  #player,
+  #player-container,
+  #player-page,
+  #tab-content,
+  #tabs,
+  #tab-renderer,
+  .side-panel,
+  .background-gradient,
+  ytmusic-player,
+  ytmusic-description-shelf-renderer,
+  ytmusic-tab-renderer,
+  tp-yt-iron-pages
+) {
+  background: transparent !important;
+  background-color: transparent !important;
+  background-image: none !important;
+}
+
+/* ===== Panel lateral de las letras ===== */
+html body ytmusic-player-page:has(
+  tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"]
+) #side-panel {
+  background: transparent !important;
+  color: #000000 !important;
+  border: none !important;
+}
+
+/* ===== Contenedor de las letras ===== */
+html body ytmusic-player-page:has(
+  tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"]
+) ytmusic-description-shelf-renderer {
+  background: transparent !important;
+  background-color: transparent !important;
+  color: #000000 !important;
+  padding: 15px 20px !important;
+  box-sizing: border-box !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* ===== LETRAS: selector exacto del inspector ===== */
+html body ytmusic-player-page
+ytmusic-description-shelf-renderer
+.non-expandable.description.style-scope.ytmusic-description-shelf-renderer {
+  font-family: "YouTube Sans", "Segoe UI", Arial, sans-serif !important;
+  font-size: var(--letra-tamano) !important;
+  font-weight: var(--letra-grosor) !important;
+  line-height: var(--letra-interlineado) !important;
+  letter-spacing: -0.5px !important;
+  color: var(--letra-color) !important;
+
+  background: transparent !important;
+  text-align: left !important;
+  white-space: pre-wrap !important;
+  overflow-wrap: break-word !important;
+
+  opacity: 1 !important;
+  filter: none !important;
+
+  margin: 0 !important;
+  padding: 20px 8px 35px !important;
+  box-sizing: border-box !important;
+}
+
+/* ===== Aplicar el tamaño a los textos internos ===== */
+html body ytmusic-player-page
+ytmusic-description-shelf-renderer
+.non-expandable.description * {
+  font-family: inherit !important;
+  font-size: inherit !important;
+  font-weight: inherit !important;
+  line-height: inherit !important;
+  letter-spacing: inherit !important;
+  color: inherit !important;
+  background-color: transparent !important;
+}
+
+/* ===== Mantener el texto negro en la letra ===== */
+html body ytmusic-player-page
+ytmusic-description-shelf-renderer
+yt-formatted-string.non-expandable.description {
+  color: #000000 !important;
+  font-size: var(--letra-tamano) !important;
+  font-weight: var(--letra-grosor) !important;
+  line-height: var(--letra-interlineado) !important;
+}
+
+/* ===== Animación de entrada de las letras ===== */
+html body ytmusic-player-page:has(
+  tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"]
+) ytmusic-description-shelf-renderer {
+  animation: entradaLetraPastel 0.45s ease-out;
+}
+
+@keyframes entradaLetraPastel {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Pestañas del reproductor ===== */
+html body ytmusic-player-page:has(
+  tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"]
+) tp-yt-paper-tabs {
+  background: transparent !important;
+  --paper-tabs-selection-bar-color: #FF5C7A !important;
+  --paper-tab-ink: #FF9EB0 !important;
+}
+
+/* ===== Texto de las pestañas inactivas ===== */
+html body ytmusic-player-page:has(
+  tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"]
+) tp-yt-paper-tab.tab-header:not(.iron-selected) {
+  color: #6E5059 !important;
+}
+
+/* ===== Pestaña LETRA seleccionada ===== */
+html body ytmusic-player-page
+tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"],
+html body ytmusic-player-page
+tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"]
+.tab-content {
+  color: #000000 !important;
+  font-weight: 700 !important;
+}
+
+/* ===== Línea rosa debajo de la pestaña ===== */
+html body ytmusic-player-page:has(
+  tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"]
+) #selectionBar {
+  background-color: #FF5C7A !important;
+  border-color: #FF5C7A !important;
+}
+
+/* ===== Portada redondeada con sombra rosa ===== */
+html body ytmusic-player-page:has(
+  tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"]
+) ytmusic-player #song-image {
+  border-radius: 20px !important;
+  overflow: hidden !important;
+
+  box-shadow:
+    0 15px 45px rgba(255, 92, 122, 0.30),
+    0 5px 15px rgba(110, 80, 89, 0.12) !important;
+}
+
+/* ===== Redondear la imagen de la portada ===== */
+html body ytmusic-player-page:has(
+  tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"]
+) ytmusic-player #song-image img {
+  border-radius: 20px !important;
+}
+
+/* ===== Conservar el GIF de la portada ===== */
+html body ytmusic-player-page:has(
+  tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"]
+) ytmusic-player #song-image::after {
+  border-radius: 20px !important;
+  background: var(--mi-gif) center / contain no-repeat !important;
+  pointer-events: none !important;
+}
+
+/* ===== Desvanecimiento en los extremos del panel ===== */
+html body ytmusic-player-page:has(
+  tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"]
+) #tab-renderer {
+  -webkit-mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    #000000 4%,
+    #000000 92%,
+    transparent 100%
+  ) !important;
+
+  mask-image: linear-gradient(
+    to bottom,
+    transparent 0%,
+    #000000 4%,
+    #000000 92%,
+    transparent 100%
+  ) !important;
+}
+
+/* ===== Barra de desplazamiento del panel de letras ===== */
+html body ytmusic-player-page:has(
+  tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"]
+) #side-panel,
+html body ytmusic-player-page:has(
+  tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"]
+) #side-panel * {
+  scrollbar-width: thin !important;
+  scrollbar-color: #FF9EB0 transparent !important;
+  scroll-behavior: smooth !important;
+}
+
+/* ===== Scroller rosa de las letras ===== */
+html body ytmusic-player-page:has(
+  tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"]
+) #side-panel ::-webkit-scrollbar {
+  width: 5px !important;
+}
+
+html body ytmusic-player-page:has(
+  tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"]
+) #side-panel ::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+
+html body ytmusic-player-page:has(
+  tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"]
+) #side-panel ::-webkit-scrollbar-thumb {
+  background: #FF9EB0 !important;
+  border-radius: 20px !important;
+}
+
+/* ===== Créditos de las letras ===== */
+html body ytmusic-player-page
+ytmusic-description-shelf-renderer :is(
+  .footer,
+  #footer,
+  .source,
+  #source
+) {
+  font-size: 12px !important;
+  font-weight: 400 !important;
+  color: #6E5059 !important;
+  opacity: 0.8 !important;
+  margin-top: 20px !important;
+}
+
+/* ===== Selección de texto rosa ===== */
+ytmusic-player-page
+ytmusic-description-shelf-renderer
+.non-expandable.description::selection,
+ytmusic-player-page
+ytmusic-description-shelf-renderer
+.non-expandable.description *::selection {
+  background: #FF9EB0 !important;
+  color: #000000 !important;
+}
+
+/* ===== Barra inferior cuando está seleccionada LETRA ===== */
+html body ytmusic-app:has(
+  ytmusic-player-page tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"]
+) ytmusic-player-bar {
+  background: #FFB8C5 !important;
+  box-shadow: 0 -4px 20px rgba(255, 92, 122, 0.12) !important;
+}
+
+/* ===== Progreso rosa intenso en la sección LETRA ===== */
+html body ytmusic-app:has(
+  ytmusic-player-page tp-yt-paper-tab.tab-header:nth-of-type(2).iron-selected[aria-selected="true"]
+) ytmusic-player-bar #progress-bar {
+  --paper-slider-active-color: #FF5C7A !important;
+  --paper-slider-knob-color: #FF5C7A !important;
+  --paper-slider-knob-start-color: #FF5C7A !important;
+}
+
+/* ===== Adaptación a ventanas pequeñas ===== */
+@media (max-width: 1000px) {
+  html {
+    --letra-tamano: 26px;
+    --letra-interlineado: 1.7;
+  }
+}
+
+@media (max-width: 650px) {
+  html {
+    --letra-tamano: 23px;
+    --letra-interlineado: 1.6;
+  }
+}
+
+/* ===== Movimiento reducido ===== */
+@media (prefers-reduced-motion: reduce) {
+  ytmusic-player-page
+  ytmusic-description-shelf-renderer {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  ytmusic-player-page #side-panel,
+  ytmusic-player-page #side-panel * {
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ===== FIN DEL CÓDIGO ===== */
+
+}
