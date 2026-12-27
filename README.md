@@ -1,6 +1,13 @@
 
 <div align="center">
 
+<img src="./SCREENSHOTS/banner.png" alt="Pink YouTube Music Official Banner" width="100%">
+
+</div>
+
+
+<div align="center">
+
 # ୨ৎ Pink YouTube Music ୨ৎ
 
 ### ♡ Pastel Music Experience ♡
