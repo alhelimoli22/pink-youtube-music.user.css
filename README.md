@@ -118,33 +118,35 @@ Combina colores delicados, GIF animados, transiciones suaves, controles personal
 ---
 
 
+
 <a id="preview"></a>
 
 ## 📸 Preview / Vista previa
 
+<div align="center">
+
 ### ୨ৎ Home Page / Página principal ୨ৎ
 
-![Página principal](./screenshots/home.png)
+![Página principal](./SCREENSHOTS/home.png)
 
 ### ୨ৎ Music Player / Reproductor musical ୨ৎ
 
-![Reproductor musical](./screenshots/player.png)
+![Reproductor musical](./SCREENSHOTS/player.png)
 
 ### ୨ৎ Pink Lyrics 1.2 ୨ৎ
 
-![Pink Lyrics](./screenshots/lyrics.png)
+![Pink Lyrics](./SCREENSHOTS/lyrics.png)
 
 ### ୨ৎ Settings / Configuración ୨ৎ
 
-![Panel de configuración](./screenshots/settings.png)
+![Panel de configuración](./SCREENSHOTS/settings.png)
 
----
+୨୧ ───────────── ♡ ───────────── ୨୧
 
-<div align="center">
-
-♡ Because music sounds prettier in pink ♡
+*Because music sounds prettier in pink.*
 
 </div>
+
 
 ---
 
