@@ -117,68 +117,32 @@ Combina colores delicados, GIF animados, transiciones suaves, controles personal
 
 ---
 
-<a id="preview"></a>
 
+<a id="preview"></a>
 
 ## 📸 Preview / Vista previa
 
-<div align="center">
-
 ### ୨ৎ Home Page / Página principal ୨ৎ
 
-<img src="screenshots/home.png" width="900" alt="Pink YouTube Music Home">
-
-<br>
+![Página principal](./screenshots/home.png)
 
 ### ୨ৎ Music Player / Reproductor musical ୨ৎ
 
-<img src="screenshots/player.png" width="900" alt="Pink Music Player">
-
-<br>
+![Reproductor musical](./screenshots/player.png)
 
 ### ୨ৎ Pink Lyrics 1.2 ୨ৎ
 
-<img src="screenshots/lyrics.png" width="900" alt="Pink Lyrics">
-
-<br>
+![Pink Lyrics](./screenshots/lyrics.png)
 
 ### ୨ৎ Settings / Configuración ୨ৎ
 
-<img src="screenshots/settings.png" width="900" alt="Pink Lyrics Settings">
-
-<br>
-
-୨୧ ───────────── ♡ ───────────── ୨୧
-
-*Because music sounds prettier in pink.*
-
-</div>
+![Panel de configuración](./screenshots/settings.png)
 
 ---
 
-### ♡ Music Player / Reproductor musical ♡
+<div align="center">
 
-*Screenshot coming soon / Captura próximamente*
-
-<!--
-<img src="screenshots/player.png" width="900" alt="Pink Music Player">
--->
-
-### ♡ Pink Lyrics 1.2 ♡
-
-*Screenshot coming soon / Captura próximamente*
-
-<!--
-<img src="screenshots/lyrics.png" width="900" alt="Pink Lyrics">
--->
-
-### ♡ Settings / Configuración ♡
-
-*Screenshot coming soon / Captura próximamente*
-
-<!--
-<img src="screenshots/settings.png" width="900" alt="Pink Lyrics Settings">
--->
+♡ Because music sounds prettier in pink ♡
 
 </div>
 
